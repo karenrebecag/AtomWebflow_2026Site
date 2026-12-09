@@ -1,0 +1,126 @@
+<!-- Popup webinar voz (dic 2026). Vive en el Footer Code del SITIO pero solo se muestra en el home ES ("/").
+     Estilos inline a proposito: no depende de tokens.css ni del DS.
+     Tras cerrarlo no vuelve en 2 horas; tras clic en el CTA no vuelve mas. Se apaga solo al terminar
+     el webinar (9 dic 2026, 11:40 COL). ?popup=1 en la URL ignora el "ya visto" para probar.
+     BORRAR ESTE BLOQUE despues del 9 dic 2026: apagado ya no hace nada, solo pesa. -->
+<div id="atom-popup-voice" role="dialog" aria-modal="true" aria-labelledby="atom-popup-voice-title"
+  style="position:fixed;inset:0;z-index:9999;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(137,137,137,0.6);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);opacity:0;">
+  <div style="position:relative;width:100%;max-width:520px;max-height:calc(100vh - 32px);overflow-y:auto;background:#ffffff;border-radius:20px;box-shadow:0 24px 64px rgba(0,0,0,0.25);font-family:'Inter Tight',system-ui,-apple-system,'Segoe UI',sans-serif;color:#171717;">
+
+    <button type="button" data-popup-close aria-label="Cerrar"
+      style="position:absolute;top:14px;right:14px;z-index:1;width:40px;height:40px;display:flex;align-items:center;justify-content:center;border:0;border-radius:10px;background:#ffffff;box-shadow:0 2px 8px rgba(0,0,0,0.15);cursor:pointer;padding:0;">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#171717" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+
+    <a href="https://luma.com/06lw1wgr?utm_source=web&amp;utm_medium=popup&amp;utm_campaign=webinar-voice" target="_blank" rel="noopener" data-popup-cta tabindex="-1" aria-hidden="true" style="display:block;">
+      <img src="https://cdn.prod.website-files.com/6890d2a7153362eed21e1c49/6b170517a9dc7bd955b9f988_popup-webinar-voz-2026-12.avif" alt="" width="800" height="800" loading="lazy"
+        style="display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top center;border-radius:20px 20px 0 0;">
+    </a>
+
+    <div style="padding:28px 28px 24px;text-align:center;">
+      <span style="display:inline-block;padding:6px 14px;border-radius:999px;background:#fff1e6;color:#c2410c;font-size:14px;font-weight:500;line-height:1.2;">Webinar en vivo</span>
+
+      <h2 id="atom-popup-voice-title" style="margin:16px 0 0;font-size:clamp(24px,5.5vw,32px);font-weight:600;line-height:1.15;letter-spacing:-0.02em;color:#171717;">
+        Llamadas con IA por <span style="color:#25d366;">WhatsApp</span>, a cualquier hora
+      </h2>
+
+      <p style="margin:12px auto 0;max-width:420px;font-size:16px;line-height:1.5;color:#52525b;">
+        Mira en vivo cómo un agente de voz vende, atiende y fideliza por llamada, sin sumar personas a tu equipo.
+      </p>
+
+      <ul style="list-style:none;margin:18px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;font-size:14px;line-height:1.4;color:#27272a;">
+        <li style="display:flex;align-items:center;gap:8px;"><span aria-hidden="true" style="width:7px;height:7px;border-radius:2px;background:#ff6600;flex:none;"></span>Demo en vivo de una llamada real</li>
+        <li style="display:flex;align-items:center;gap:8px;"><span aria-hidden="true" style="width:7px;height:7px;border-radius:2px;background:#ff6600;flex:none;"></span>Casos de uso para tu industria</li>
+        <li style="display:flex;align-items:center;gap:8px;"><span aria-hidden="true" style="width:7px;height:7px;border-radius:2px;background:#ff6600;flex:none;"></span>Postulación a una demo gratis por 30 días</li>
+      </ul>
+
+      <a href="https://luma.com/06lw1wgr?utm_source=web&amp;utm_medium=popup&amp;utm_campaign=webinar-voice" target="_blank" rel="noopener" data-popup-cta
+        style="display:inline-block;margin-top:24px;padding:13px 26px;border-radius:10px;background:#111111;color:#ffffff;font-size:16px;font-weight:500;line-height:1.2;text-decoration:none;">
+        Reserva tu lugar
+      </a>
+
+      <dl style="margin:24px 0 0;padding:20px 0 0;border-top:1px solid #e4e4e7;display:flex;flex-wrap:wrap;justify-content:center;gap:16px 8px;">
+        <div style="flex:1 1 130px;">
+          <dt style="font-size:22px;font-weight:500;line-height:1.2;color:#171717;">9 dic</dt>
+          <dd style="margin:4px 0 0;font-size:13px;line-height:1.35;color:#52525b;">Miércoles, 11:00 a. m. (COL)</dd>
+        </div>
+        <div style="flex:1 1 130px;">
+          <dt style="font-size:22px;font-weight:500;line-height:1.2;color:#171717;">40 min</dt>
+          <dd style="margin:4px 0 0;font-size:13px;line-height:1.35;color:#52525b;">En vivo por Zoom</dd>
+        </div>
+        <div style="flex:1 1 130px;">
+          <dt style="font-size:22px;font-weight:500;line-height:1.2;color:#171717;">500 min</dt>
+          <dd style="margin:4px 0 0;font-size:13px;line-height:1.35;color:#52525b;">Gratis en la demo para tu empresa</dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+</div>
+
+<script data-cfasync="false">
+(function () {
+  var KEY = 'atomPopupVoiceUntil';
+  var SNOOZE_MS = 2 * 60 * 60 * 1000;
+  // Fin del webinar: 9 dic 2026 11:40 en Colombia (UTC-5). Despues el popup no se muestra nunca.
+  var END_AT = Date.UTC(2026, 11, 9, 16, 40);
+  var DELAY_MS = 1500;
+  // Mismo velo que el navbar de Pigmento: entra lento y sale rapido.
+  var EXIT_MS = 150;
+  var T_IN = 'opacity .3s cubic-bezier(0.625,0.05,0,1)';
+  var T_OUT = 'opacity .15s cubic-bezier(0.3,0,1,1)';
+  var root = document.getElementById('atom-popup-voice');
+  if (!root || Date.now() >= END_AT) return;
+  if (location.pathname !== '/') return;
+
+  var forced = /[?&]popup=1\b/.test(location.search);
+  var seen = false;
+  try { seen = Date.now() < Number(localStorage.getItem(KEY) || 0); } catch (e) {}
+  if (seen && !forced) return;
+
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var closeBtn = root.querySelector('[data-popup-close]');
+  var lastFocus = null;
+  var prevOverflow = '';
+
+  function remember(until) { try { localStorage.setItem(KEY, String(until)); } catch (e) {} }
+
+  function onKey(e) {
+    if (e.key === 'Escape') { close(); return; }
+    // Trap de foco minimo: el dialogo es modal, el Tab no debe salir a la pagina de atras.
+    if (e.key !== 'Tab') return;
+    var f = root.querySelectorAll('a[href]:not([tabindex="-1"]), button');
+    var first = f[0], last = f[f.length - 1];
+    if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+    else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+  }
+
+  function open() {
+    lastFocus = document.activeElement;
+    prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    root.style.display = 'flex';
+    root.style.transition = reduce ? 'none' : T_IN;
+    requestAnimationFrame(function () { root.style.opacity = '1'; });
+    closeBtn.focus();
+    document.addEventListener('keydown', onKey);
+  }
+
+  function close(until) {
+    remember(typeof until === 'number' ? until : Date.now() + SNOOZE_MS);
+    document.removeEventListener('keydown', onKey);
+    document.body.style.overflow = prevOverflow;
+    root.style.transition = reduce ? 'none' : T_OUT;
+    root.style.opacity = '0';
+    setTimeout(function () {
+      root.style.display = 'none';
+      if (lastFocus && lastFocus.focus) lastFocus.focus();
+    }, reduce ? 0 : EXIT_MS);
+  }
+
+  closeBtn.addEventListener('click', function () { close(); });
+  root.addEventListener('click', function (e) { if (e.target === root) close(); });
+  root.querySelectorAll('[data-popup-cta]').forEach(function (a) { a.addEventListener('click', function () { close(END_AT); }); });
+
+  setTimeout(open, DELAY_MS);
+})();
+</script>
